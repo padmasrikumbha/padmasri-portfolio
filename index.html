@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padmasri Kumbha | AWS Solutions Architect & Cloud AI Engineer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>PK<span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-greeting">Hello, I'm</div>
+            <h1 class="hero-name">Padmasri Kumbha</h1>
+            <div class="hero-title">
+                <span class="typing-wrapper">
+                    <span id="typingText"></span>
+                    <span class="cursor">|</span>
+                </span>
+            </div>
+            <p class="hero-description">
+                Building intelligent, automated business solutions with 
+                <span class="highlight">Generative AI</span> and 
+                <span class="highlight">Cloud-Native Architectures</span>
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4+</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        AWS Certified Solutions Architect and Cloud AI Engineer with around <strong>3 years of experience</strong> 
+                        specializing in the development of Generative AI workflows and cloud-native architectures.
+                    </p>
+                    <p>
+                        Expert in leveraging <strong>Amazon Bedrock</strong>, <strong>Amazon Lex</strong>, and 
+                        <strong>Amazon Transcribe</strong> to build intelligent, automated business solutions. 
+                        Highly skilled in integrating AI services within serverless frameworks to achieve 
+                        scalability, high availability, and optimal performance.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Hyderabad, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91-7893719829</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>kumbhapadmasri@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="profile-card">
+                        <div class="profile-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="profile-rings">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                        </div>
+                        <div class="orbit-icons">
+                            <div class="orbit-icon orbit-1"><i class="fab fa-aws"></i></div>
+                            <div class="orbit-icon orbit-2"><i class="fas fa-brain"></i></div>
+                            <div class="orbit-icon orbit-3"><i class="fas fa-robot"></i></div>
+                            <div class="orbit-icon orbit-4"><i class="fas fa-server"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span> Skills & Expertise
+            </h2>
+            <div class="skills-grid">
+                <!-- AI/ML & GenAI -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI / ML & GenAI</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Amazon Bedrock</span>
+                        <span class="skill-tag">Amazon Lex</span>
+                        <span class="skill-tag">Amazon Transcribe</span>
+                        <span class="skill-tag">Amazon Textract</span>
+                        <span class="skill-tag">SageMaker</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                        <span class="skill-tag">Conversational AI</span>
+                        <span class="skill-tag">AI Automation</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS Lambda</span>
+                        <span class="skill-tag">API Gateway</span>
+                        <span class="skill-tag">S3</span>
+                        <span class="skill-tag">DynamoDB</span>
+                        <span class="skill-tag">RDS</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">CloudFront</span>
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">CI/CD Pipelines</span>
+                        <span class="skill-tag">IaC</span>
+                        <span class="skill-tag">Cloud Security</span>
+                    </div>
+                </div>
+
+                <!-- Development -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Serverless</span>
+                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">Agile Methodologies</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span> Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Cloud AI Engineer</h3>
+                            <span class="timeline-company">
+                                <i class="fas fa-building"></i> BizCloud Experts
+                            </span>
+                        </div>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> Nov 2023 – Present
+                        </span>
+                        <ul class="timeline-details">
+                            <li>Architected AI-powered serverless infrastructure using AWS Lambda and Amazon Bedrock to drive business automation</li>
+                            <li>Engineered scalable Generative AI microservices, optimizing model response handling and API performance</li>
+                            <li>Integrated end-to-end AI pipelines and CI/CD workflows using Terraform and GitHub Actions for rapid feature delivery</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Cloud AI Intern</h3>
+                            <span class="timeline-company">
+                                <i class="fas fa-building"></i> BizCloud Experts
+                            </span>
+                        </div>
+                        <span class="timeline-date">
+                            <i class="fas fa-calendar-alt"></i> Sep 2023 – Oct 2023
+                        </span>
+                        <ul class="timeline-details">
+                            <li>Gained hands-on experience with AWS cloud services and AI/ML integrations</li>
+                            <li>Contributed to development of cloud-native applications and serverless architectures</li>
+                            <li>Transitioned to full-time role based on exceptional performance and rapid skill development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <h3>Alliance Air Freight</h3>
+                            <p class="project-subtitle">AI Freight Automation</p>
+                            <div class="project-preview-tags">
+                                <span>Amazon Bedrock</span>
+                                <span>Lambda</span>
+                                <span>Python</span>
+                            </div>
+                            <div class="flip-hint">
+                                <i class="fas fa-sync-alt"></i> Hover for details
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <h3>Alliance Air Freight</h3>
+                            <p class="project-description">
+                                Architected Generative AI workflows via Amazon Bedrock to automate freight quote 
+                                and invoice analysis, accelerating reconciliation cycles.
+                            </p>
+                            <div class="project-tech">
+                                <span>Amazon Bedrock</span>
+                                <span>AWS Lambda</span>
+                                <span>S3</span>
+                                <span>DynamoDB</span>
+                                <span>Python</span>
+                                <span>Terraform</span>
+                            </div>
+                            <div class="project-achievements">
+                                <h4><i class="fas fa-trophy"></i> Key Achievements</h4>
+                                <ul>
+                                    <li>Reduced manual reconciliation time by 70%</li>
+                                    <li>Automated invoice processing pipeline</li>
+                                    <li>Built intelligent document analysis system</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h3>Amazon Connect & Lex</h3>
+                            <p class="project-subtitle">Conversational AI PoC</p>
+                            <div class="project-preview-tags">
+                                <span>Amazon Lex</span>
+                                <span>Transcribe</span>
+                                <span>Connect</span>
+                            </div>
+                            <div class="flip-hint">
+                                <i class="fas fa-sync-alt"></i> Hover for details
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <h3>Amazon Connect & Lex</h3>
+                            <p class="project-description">
+                                Built intelligent support flows using Amazon Lex and Transcribe to automate 
+                                customer service and real-time sentiment analysis.
+                            </p>
+                            <div class="project-tech">
+                                <span>Amazon Lex</span>
+                                <span>Amazon Transcribe</span>
+                                <span>Amazon Connect</span>
+                                <span>Lambda</span>
+                                <span>Python</span>
+                                <span>DynamoDB</span>
+                            </div>
+                            <div class="project-achievements">
+                                <h4><i class="fas fa-trophy"></i> Key Achievements</h4>
+                                <ul>
+                                    <li>Automated 60% of customer queries</li>
+                                    <li>Implemented real-time sentiment tracking</li>
+                                    <li>Reduced average handling time</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <h3>Neiman Marcus</h3>
+                            <p class="project-subtitle">AI-Integrated E-Commerce</p>
+                            <div class="project-preview-tags">
+                                <span>Terraform</span>
+                                <span>CloudFront</span>
+                                <span>CI/CD</span>
+                            </div>
+                            <div class="flip-hint">
+                                <i class="fas fa-sync-alt"></i> Hover for details
+                            </div>
+                        </div>
+                        <div class="project-card-back">
+                            <h3>Neiman Marcus</h3>
+                            <p class="project-description">
+                                Developed resilient cloud-native services utilizing Terraform (IaC) to manage 
+                                scalable AI environments with integrated Cloud Security.
+                            </p>
+                            <div class="project-tech">
+                                <span>Terraform</span>
+                                <span>AWS Lambda</span>
+                                <span>API Gateway</span>
+                                <span>CloudFront</span>
+                                <span>DynamoDB</span>
+                                <span>Python</span>
+                                <span>CI/CD</span>
+                            </div>
+                            <div class="project-achievements">
+                                <h4><i class="fas fa-trophy"></i> Key Achievements</h4>
+                                <ul>
+                                    <li>Achieved 99.9% uptime</li>
+                                    <li>Implemented IaC for reproducible deployments</li>
+                                    <li>Enhanced security posture</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span> Certifications
+            </h2>
+            <div class="certifications-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3>AWS Certified Solutions Architect</h3>
+                    <p>Amazon Web Services</p>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i> Verified
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning Specialty</h3>
+                    <p>Amazon Web Services</p>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i> Verified
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Prompt Engineer</h3>
+                    <p>AI Certification</p>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i> Verified
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Claude 101</h3>
+                    <p>Anthropic</p>
+                    <div class="cert-badge">
+                        <i class="fas fa-certificate"></i> Verified
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">06.</span> Education
+            </h2>
+            <div class="education-grid">
+                <div class="edu-card reveal">
+                    <div class="edu-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <p class="edu-institution">Acharya Nagarjuna University</p>
+                    <span class="edu-year">2022</span>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Bachelor of Science (B.Sc)</h3>
+                    <p class="edu-institution">Andhra Loyola College</p>
+                    <span class="edu-year">2020</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">07.</span> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:kumbhapadmasri@gmail.com">kumbhapadmasri@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+917893719829">+91-7893719829</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <span>Hyderabad, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Padmasri Kumbha<span class="logo-bracket">/&gt;</span>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:kumbhapadmasri@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <p class="footer-text">
+                    &copy; 2024 Padmasri Kumbha. Built with passion and cloud-native thinking.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
